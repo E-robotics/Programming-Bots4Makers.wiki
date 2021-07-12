@@ -1,7 +1,7 @@
 0. [Home](https://github.com/E-robotics/Programming-Bots4Makers/wiki)  
 1. Arduino & mBlock
 2. Programming  
-   2.1 Project 0: Check-Up  
+   [2.1 Project 0]: Check-Up(https://github.com/E-robotics/Programming-Bots4Makers/wiki/Programming:-Check-Up)  
    2.2 Project 1: Tune motors  
    2.3 Project 2: Simple sequence movements  
    2.4 Project 3: Working with an RGB LED  
