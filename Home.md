@@ -4,4 +4,4 @@ The programming page for the _E-Learning course on Mobile Robotics for Adult Edu
 
 ## Programming Bots4Makers Autonomous Car
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/programming.png" width="500"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/programming.png" width="1024"></div>
