@@ -1,3 +1,4 @@
+0. Home
 1. Arduino & mBlock
 2. Programming  
    2.1 Project 0: Check-Up  
