@@ -8,4 +8,4 @@
    2.5 [Project 4: Obstacle-avoidance smart robot](https://github.com/E-robotics/Programming-Bots4Makers/wiki/Programming:-Obstacle-avoidance-smart-robot)  
    2.6 [Project 5: Line-following smart robot](https://github.com/E-robotics/Programming-Bots4Makers/wiki/Programming:-Line-following-smart-robot)  
    2.7 [Project 6: All in 1 program](https://github.com/E-robotics/Programming-Bots4Makers/wiki/Programming:-All-in-1-program)  
-3. [Other Resources](https://github.com/E-robotics/Programming-Bots4Makers/wiki/Other-Resources)
+3. [Resources](https://github.com/E-robotics/Programming-Bots4Makers/tree/main/SampleProjects)
