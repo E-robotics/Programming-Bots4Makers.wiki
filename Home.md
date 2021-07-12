@@ -2,6 +2,6 @@
 
 The main page for the _E-Learning course on Mobile Robotics for Adult Education: the fourth industrial revolution_ Erasmus + Project
 
-## Bots4Makers Autonomous Car
+## Programming Bots4Makers Autonomous Car
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Bots4Makers/raw/master/wiki/images/robot.png" width="250"></div>
