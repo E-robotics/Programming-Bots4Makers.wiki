@@ -1,4 +1,4 @@
-# Welcome to the Bots4Makers wiki!
+# Welcome to the Programming Bots4Makers wiki!
 
 The programming page for the _E-Learning course on Mobile Robotics for Adult Education: the fourth industrial revolution_ Erasmus + Project
 
