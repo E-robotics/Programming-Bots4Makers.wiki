@@ -1,6 +1,5 @@
 ## Programming Bots4Makers Autonomous Car: Check Up
 
-The 
 https://github.com/E-robotics/Programming-Bots4Makers/blob/main/SampleProjects/0.Bots4Makers.Check.sb2  
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/mblock.Check.png" width="768"></div>  
