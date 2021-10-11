@@ -1,7 +1,3 @@
-# Welcome to the Programming Bots4Makers wiki!
-
-The programming page for the _E-Learning course on Mobile Robotics for Adult Education: the fourth industrial revolution_ Erasmus + Project
-
 ## Programming Bots4Makers Autonomous Car: Check Up
 
 
