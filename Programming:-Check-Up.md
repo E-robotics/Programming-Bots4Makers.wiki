@@ -1,11 +1,15 @@
 ## Programming Bots4Makers Autonomous Car: Check Up
   
 To make sure every wire connection is correct, you can upload the https://github.com/E-robotics/Programming-Bots4Makers/blob/main/SampleProjects/0.Bots4Makers.Check.sb2 project to the robot.  
+This project allows you to test all the cable connections in your robot, by testing every component.  
   
+By observing the robot and comparing it to the expected programmed behaviour, its possible to know wich jumper cables are not well connected.  
+    
 When you open the project on mBlock, you should get a code like the one depicted below:  
   
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/mblock.Check.png" width="768"></div>  
-  
+
+
 ADD SCREEN CAPTURE OF UPLOAD TO ARDUINO  
 
 ADD VIDEO OF EXPECTED BEHAVIOUR  
