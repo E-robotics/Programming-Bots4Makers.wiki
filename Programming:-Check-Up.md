@@ -1,5 +1,7 @@
 ## Programming Bots4Makers Autonomous Car: Check Up
   
+  At this point, you will have to make a change in the Wiring: THE WIRE THAT IS CONNECTED TO A6 MUST BE CHANGED TO D4 
+  
 To make sure every wire connection is correct, you can upload the https://github.com/E-robotics/Programming-Bots4Makers/blob/main/SampleProjects/0.Bots4Makers.Check.sb2 project to the robot.  
 This project allows you to test all the cable connections in your robot, by testing every component.  
   
@@ -31,8 +33,7 @@ The expected behaviour of your Robot, after uploading the Check-Up program and, 
   
   And then it will stop moving.
   
-  At this point, you will have to make a change in the Wiring:
-  THE WIRE THAT IS CONNECTED TO A6 MUST BE CHANGED TO D4
+
 
 
 
