@@ -8,11 +8,11 @@ By observing the robot and comparing it to the expected programmed behaviour, it
 When you open the project on mBlock, you should get a code like the one depicted below:  
   
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/mblock.Check.png" width="768"></div>  
-
-
+  
+  
 If you decide to go with the Arduino IDE, when you open the Check-up project (https://github.com/E-robotics/Programming-Bots4Makers/blob/main/SampleProjects/0.Bots4Makers.Check.sb2) you will get the following code:
-
-
+  
+  
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/ArduinoIDECheckup.png" width="768"></div> 
 
 
