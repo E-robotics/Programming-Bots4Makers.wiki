@@ -33,10 +33,18 @@ The expected behaviour of your Robot, after uploading the Check-Up program and, 
   
   And then it will stop moving.
   
+  At this point of the program, you have already checked the connections of the Ultrasonic Sensor, the motors and the RGB LED. You still have to check the connections of the Line Sensor.
+  
+  To do so, you need to pick the robot in your hands and place one finger under each of the sensors, one at a time.
+  When putting the hand under the:
+  * Left sensor -> Red led will light;
+  * Middle sensor -> Green led will light;
+  * Right sensor -> Blue led will light.
+  
+  After this procedure, the robot will restart the Check-up procedure.
 
 
-
-
+Suggested TO-DO:
 ADD KNOWLEDGE BASE OF POSSIBLE ERRORS
 
   
