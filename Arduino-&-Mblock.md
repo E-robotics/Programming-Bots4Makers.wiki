@@ -6,7 +6,7 @@ https://www.arduino.cc/en/software
 https://downloads.arduino.cc/arduino-1.8.16-windows.exe  
   
   
-ADD SCREEN CAPTURE OF INSTALATION  
+
   
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/mblock.png" width="768"></div>
 
@@ -15,4 +15,4 @@ mBlock 3.4.11
 https://dl.makeblock.com/mblock3/mBlock_win_V3.4.11.exe  
 https://dl.makeblock.com/mblock3/mBlock_mac_V3.4.11.zip  
 
-ADD SCREEN CAPTURE OF INSTALATION  
+
