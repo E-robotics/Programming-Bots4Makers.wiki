@@ -19,7 +19,10 @@ If you decide to go with the Arduino IDE, when you open the Check-up project (ht
 SUGGESTED TO-DO:
 ADD SCREEN CAPTURE OF UPLOAD TO ARDUINO  
 
-ADD VIDEO OF EXPECTED BEHAVIOUR  
+The expected behaviour of your Robot, after uploading the Check-Up program and, if every wire connection is made correctly would be the following:
+  
+  
+
 
 ADD KNOWLEDGE BASE OF POSSIBLE ERRORS
 
