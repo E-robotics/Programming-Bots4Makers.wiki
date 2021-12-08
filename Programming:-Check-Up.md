@@ -21,7 +21,15 @@ ADD SCREEN CAPTURE OF UPLOAD TO ARDUINO
 
 The expected behaviour of your Robot, after uploading the Check-Up program and, if every wire connection is made correctly would be the following:
   
+  * Both the red Led on the Arduino and the Motor Controller will light red;
+  * The Arduino L led will start blinking, waiting for you to pass your hand in front of the Ultrasonic Sensor;
+    
+  After passing your hand in front of the Ultrasonic Sensor, the following will occur:
+  * The robot will start moving forward with the RGB Led turning RED;
+  * The robot will start moving backwards with the RGB Led turning GREEN;
+  * The robot will start moving forward with the RGB Led turning BLUE;
   
+  And then it will stop moving.
 
 
 ADD KNOWLEDGE BASE OF POSSIBLE ERRORS
