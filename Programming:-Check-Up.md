@@ -30,6 +30,10 @@ The expected behaviour of your Robot, after uploading the Check-Up program and, 
   * The robot will start moving forward with the RGB Led turning BLUE;
   
   And then it will stop moving.
+  
+  At this point, you will have to make a change in the Wiring:
+  THE WIRE THAT IS CONNECTED TO A6 MUST BE CHANGED TO D4
+
 
 
 ADD KNOWLEDGE BASE OF POSSIBLE ERRORS
