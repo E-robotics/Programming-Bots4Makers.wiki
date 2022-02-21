@@ -47,7 +47,7 @@ The expected behaviour of your Robot, after uploading the Check-Up program and, 
 Check the following video and compare it to your robot. Try to find any visible differences.
 <P>
 
-[![](https://github.com/E-robotics/Programming-Bots4Makers/Wiki/Images/Checkup Video.png)](https://www.youtube.com/watch?v=r0W6NKZy7Zc "")
+[![](https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Checkup Video.png)](https://www.youtube.com/watch?v=r0W6NKZy7Zc "")
 <P>
 
 
