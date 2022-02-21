@@ -12,6 +12,14 @@ When you open the project on mBlock, you should get a code like the one depicted
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/mblock.Check.png" width="768"></div>  
   
   
+To upload the project to your robot, connect the USB cable to the arduino and to the computer and follow the instructions on the following video:
+<P>
+
+[![](https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Upload_a_Project.png)](https://youtu.be/Y33lEvi4M8A "")
+<P>
+  
+Remember that, in your computer, the COM port number might not be the same as depicted in the video.  
+  
 If you decide to go with the Arduino IDE, when you open the Check-up project (https://github.com/E-robotics/Programming-Bots4Makers/blob/main/SampleProjects/0.Bots4Makers.Check.sb2) you will get the following code:
   
   
