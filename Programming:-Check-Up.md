@@ -44,6 +44,13 @@ The expected behaviour of your Robot, after uploading the Check-Up program and, 
   After this procedure, the robot will restart the Check-up procedure.
 
 
+Check the following video and compare it to your robot. Try to find any visible differences.
+<P>
+
+[![](https://github.com/E-robotics/Programming-Bots4Makers/Wiki/Images/Checkup Video.png)](https://www.youtube.com/watch?v=r0W6NKZy7Zc "")
+<P>
+
+
 Suggested TO-DO:
 ADD KNOWLEDGE BASE OF POSSIBLE ERRORS
 
