@@ -25,10 +25,7 @@ If you decide to go with the Arduino IDE, when you open the Check-up project (ht
   
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/ArduinoIDECheckup.png" width="768"></div> 
 
-
-SUGGESTED TO-DO:
-ADD SCREEN CAPTURE OF UPLOAD TO ARDUINO  
-
+  
 The expected behaviour of your Robot, after uploading the Check-Up program and, if every wire connection is made correctly would be the following:
   
   * Both the red Led on the Arduino and the Motor Controller will light red;
