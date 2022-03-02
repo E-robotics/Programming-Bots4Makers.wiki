@@ -11,8 +11,8 @@ Moving forward, backwords and turning left and right will be your next goals.
 Starting this task, your next step is to tweak your motors so that the robot goes forward and backwards in the most correct possible way.
   
 Lets start with moving forward...  
-Pick 2 motorFRONT blocks from the Data & Blocks group and place them inside the Forever block.  
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/data_n_blocks.png" width="500"></div>
+Pick 2 motorFRONT blocks from the Data & Blocks group (see next picture) and place them inside the Forever block.  
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/data_n_blocks.png" width="300"></div>
   
 You should get something like the next picture...  
   
