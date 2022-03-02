@@ -37,4 +37,4 @@ To with side does your robot turn? Left? Yes.. It should turn to the left side..
 But.. it doesnt turn exactly 90 degrees left...  
   
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Rotation2.png" width="500"></div>
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/basicMovements.png" width="500"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/basicMovements.png" width="768"></div>
