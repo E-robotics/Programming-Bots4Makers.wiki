@@ -80,6 +80,7 @@ To give the sets of blocks you created a name (aka creating new procedures), you
   
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/makeablock.png" width="500"></div>
   
+  
 At the end of this stage, you should have created these 4 new blocks that you can use in the next steps.  
   
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/basicMovements.png" width="768"></div>
