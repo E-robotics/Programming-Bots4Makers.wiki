@@ -10,7 +10,22 @@ This has to do with the power of your battery and with the energy distribution t
 Moving forward, backwords and turning left and right will be your next goals.  
 Starting this task, your next step is to tweak your motors so that the robot goes forward and backwards in the most correct possible way.
   
+Lets start with moving forward...  
+Pick 2 motorFRONT blocks from the Data & Blocks group and place them inside the Forever block.  
+You should get something like the next picture...  
+  
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/motorFront130.png" width="768"></div>
+  
+Now, upload the project to your robot.  
+Instead of doing all the things that it did in the Checkup and simply will be moving forward.  
+Now its time to fine tune the speeds so that your robot will move forward as straight as possible.  
+  
+But... how do I do it? - you're asking... easy...  
+  
+  
+Now, take your motorFRONT blocks out of the Forever block and place them aside.  
+Next step is to pick 2 motorREVERSE blocks from the Data & Blocks group and place them inside the Forever block.  
+  
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/motorreverse130.png" width="768"></div>
   
 Now that you have fine tunned your engines, you will have to program it tu turn left and right.  
