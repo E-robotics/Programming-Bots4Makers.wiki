@@ -34,7 +34,7 @@ But... how do I do it? - you're asking... easy...  Check the following table and
 | What your robot is doing | What you should do |
 | ----------- | ----------- |
 | Moving forward but doing curves to the right side | Reduce the value of motor number 2 speed |
-| Moving forward but doing curves to the left side | educe the value of motor number 2 speed |
+| Moving forward but doing curves to the left side | Reduce the value of motor number 2 speed |
 <P>
 
 Now, take your motorFRONT blocks out of the Forever block and place them aside.  
@@ -48,7 +48,7 @@ Check the following table and try different values until you correct the traject
 | What your robot is doing | What you should do |
 | ----------- | ----------- |
 | Moving forward but doing curves to the right side | Reduce the value of motor number 1 speed |
-| Moving forward but doing curves to the left side | educe the value of motor number 2 speed |
+| Moving forward but doing curves to the left side | Reduce the value of motor number 2 speed |
 <P>
 As you can see, the process is the same but, as your robot is moving backwards, the number of the motor you have to change is reversed also.  
   
@@ -60,6 +60,14 @@ To do so, build the following code in your mBlock project and test it.
   
 To with side does your robot turn? Left? Yes.. It should turn to the left side...  
 But.. it doesnt turn exactly 90 degrees left...  
+Check the following table and try different values until you manage to put the robot to make an almost perfect 90º turn.  
+  
+| What your robot is doing | What you should do |
+| ----------- | ----------- |
+| Turning to the left side, more than 90º | Reduce the value of the first wait block |
+| Turning to the left side, less than 90º | Increase the value of the first wait block |
+<P>
+NOTE: Depending on your battery, the values usually range from 0.25 s to 0.35 s.  
   
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Rotation2.png" width="500"></div>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/basicMovements.png" width="768"></div>
