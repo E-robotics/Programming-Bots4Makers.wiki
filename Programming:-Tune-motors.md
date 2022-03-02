@@ -26,15 +26,15 @@ But... how do I do it? - you're asking... easy...
 Now, take your motorFRONT blocks out of the Forever block and place them aside.  
 Next step is to pick 2 motorREVERSE blocks from the Data & Blocks group and place them inside the Forever block.  
   
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/motorreverse130.png" width="768"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/motorreverse130.png" width="500"></div>
   
 Now that you have fine tunned your engines, you will have to program it tu turn left and right.  
 To do so, build the following code in your mBlock project and test it.  
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Rotation.png" width="768"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Rotation.png" width="500"></div>
   
 To with side does your robot turn? Left? Yes.. It should turn to the left side...  
 But.. it doesnt turn exactly 90 degrees left...  
   
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Rotation2.png" width="768"></div>
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/basicMovements.png" width="768"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Rotation2.png" width="500"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/basicMovements.png" width="500"></div>
