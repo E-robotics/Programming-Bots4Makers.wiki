@@ -69,5 +69,12 @@ Check the following table and try different values until you manage to put the r
 <P>
 NOTE: Depending on your battery, the values usually range from 0.25 s to 0.35 s.  
   
+Now, you need to create new blocks to make the robot turn right:  
+  
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Rotation2.png" width="500"></div>
+  
+Don't forget to fine-tune the right turn also.  
+  
+At the end of this stage, you should have created these 4 new blocks that you can use in the next steps.  
+  
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/basicMovements.png" width="768"></div>
