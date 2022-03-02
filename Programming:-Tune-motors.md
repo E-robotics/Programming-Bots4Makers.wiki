@@ -14,7 +14,7 @@ Lets start with moving forward...
 Pick 2 motorFRONT blocks from the Data & Blocks group and place them inside the Forever block.  
 You should get something like the next picture...  
   
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/motorFront130.png" width="768"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/motorFront130.png" width="500"></div>
   
 Now, upload the project to your robot.  
 Instead of doing all the things that it did in the Checkup and simply will be moving forward.  
