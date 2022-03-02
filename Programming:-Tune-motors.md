@@ -4,7 +4,7 @@ The programming page for the _E-Learning course on Mobile Robotics for Adult Edu
 
 ## Tunning the motors
   
-If your Chekup was correct, you have noticed that your robot goes forward but not necessarilly in a straight line.  
+If your Checkup was correct, you have noticed that your robot goes forward but not necessarilly in a straight line.  
 This has to do with the power of your battery and with the energy distribution that is done by the L298 motor controller module.
   
 Moving forward, backwords and turning left and right will be your next goals.  
@@ -23,14 +23,17 @@ Now, upload the project to your robot.
 Instead of doing all the things that it did in the Checkup and simply will only be moving forward. It does so, because you are telling the robot to "forever turn motor 1 and motor 2 forward". So.. that's what it does.   
   
 Now its time to fine tune the speeds so that your robot will move forward as straight as possible.  
-To do so, you have to remember two simple things:  
+To do so, you have to remember three simple things:  
 * In the motorFRONT blocks, the first number represents the motor number and the second, represents the speed;  
 * Motor number 1 is the one in the right side and motor number 2 is the one on the left side.  
+* Speed values can be between 0 and 255. This fact has to do with the fact that arduino nano uses an 8 bit system in Pulse Width Modulation, or PWM, a technique for getting analog results with digital means.
   
   
 But... how do I do it? - you're asking... easy...  
   
-  
+If your robot is:  
+* moving forward but describing a curve to the right side: Change 
+
 Now, take your motorFRONT blocks out of the Forever block and place them aside.  
 Next step is to pick 2 motorREVERSE blocks from the Data & Blocks group and place them inside the Forever block.  
   
