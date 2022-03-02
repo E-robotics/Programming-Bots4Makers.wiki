@@ -29,7 +29,7 @@ To do so, you have to remember three simple things:
 * Speed values can be between 0 and 255. This fact has to do with the fact that arduino nano uses an 8 bit system in Pulse Width Modulation, or PWM, a technique for getting analog results with digital means.
   
   
-But... how do I do it? - you're asking... easy...  Check the folloing table and try different values until you correct the trajectory.  
+But... how do I do it? - you're asking... easy...  Check the following table and try different values until you correct the trajectory.  
   
 | What your robot is doing | What you should do |
 | ----------- | ----------- |
@@ -37,14 +37,23 @@ But... how do I do it? - you're asking... easy...  Check the folloing table and 
 | Moving forward but doing curves to the left side | educe the value of motor number 2 speed |
 <P>
 
-* moving forward but describing a curve to the right side: Change 
-
 Now, take your motorFRONT blocks out of the Forever block and place them aside.  
 Next step is to pick 2 motorREVERSE blocks from the Data & Blocks group and place them inside the Forever block.  
   
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/motorreverse130.png" width="500"></div>
   
-Now that you have fine tunned your engines, you will have to program it tu turn left and right.  
+Once you upload the new program to your robot, it will start to move backwards. But... like you found out in the moving forward exercise, also in the moving backwards, your robot will not describe a straight line.  
+Check the following table and try different values until you correct the trajectory.  
+  
+| What your robot is doing | What you should do |
+| ----------- | ----------- |
+| Moving forward but doing curves to the right side | Reduce the value of motor number 1 speed |
+| Moving forward but doing curves to the left side | educe the value of motor number 2 speed |
+<P>
+As you can see, the process is the same but, as your robot is moving backwards, the number of the motor you have to change is reversed also.  
+  
+  
+Now that you have fine tunned your engines, you will have to program it to turn left and right.  
 To do so, build the following code in your mBlock project and test it.  
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Rotation.png" width="500"></div>
