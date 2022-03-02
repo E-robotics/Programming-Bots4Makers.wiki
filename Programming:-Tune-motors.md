@@ -15,12 +15,12 @@ Pick 2 motorFRONT blocks from the Data & Blocks group (see next picture) and pla
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/data_n_blocks.png" width="300"></div>
   
   
-When you do so, you should get something like the next picture...  
+When you do so, you should get something like the code in the next picture...  
   
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/motorFront130.png" width="500"></div>
   
 Now, upload the project to your robot.  
-Instead of doing all the things that it did in the Checkup and simply will be moving forward.  
+Instead of doing all the things that it did in the Checkup and simply will only be moving forward. It does so, because you are telling the robot to "forever turn motor 1 and motor 2 forward". So.. that's what it does.    
 Now its time to fine tune the speeds so that your robot will move forward as straight as possible.  
   
 But... how do I do it? - you're asking... easy...  
