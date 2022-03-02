@@ -20,8 +20,13 @@ When you do so, you should get something like the code in the next picture...
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/motorFront130.png" width="500"></div>
   
 Now, upload the project to your robot.  
-Instead of doing all the things that it did in the Checkup and simply will only be moving forward. It does so, because you are telling the robot to "forever turn motor 1 and motor 2 forward". So.. that's what it does.    
+Instead of doing all the things that it did in the Checkup and simply will only be moving forward. It does so, because you are telling the robot to "forever turn motor 1 and motor 2 forward". So.. that's what it does.   
+  
 Now its time to fine tune the speeds so that your robot will move forward as straight as possible.  
+To do so, you have to remember two simple things:  
+* In the motorFRONT blocks, the first number represents the motor number and the second, represents the speed;  
+* Motor number 1 is the one in the right side and motor number 2 is the one on the left side.  
+  
   
 But... how do I do it? - you're asking... easy...  
   
