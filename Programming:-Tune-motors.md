@@ -29,9 +29,14 @@ To do so, you have to remember three simple things:
 * Speed values can be between 0 and 255. This fact has to do with the fact that arduino nano uses an 8 bit system in Pulse Width Modulation, or PWM, a technique for getting analog results with digital means.
   
   
-But... how do I do it? - you're asking... easy...  
+But... how do I do it? - you're asking... easy...  Check the folloing table and try different values until you correct the trajectory.  
   
-If your robot is:  
+| What your robot is doing | What you should do |
+| ----------- | ----------- |
+| Moving forward but doing curves to the right side | Reduce the value of motor number 2 speed |
+| Moving forward but doing curves to the left side | educe the value of motor number 2 speed |
+<P>
+
 * moving forward but describing a curve to the right side: Change 
 
 Now, take your motorFRONT blocks out of the Forever block and place them aside.  
