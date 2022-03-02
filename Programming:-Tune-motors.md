@@ -76,7 +76,10 @@ Don't forget that you should not delete the older blocks. Just move them aside.
   
 Don't forget to fine-tune the right turn also.  
   
+To give the sets of blocks you created a name (aka creating new procedures), you should go to Data & Blocks and click the Make a Block button.  
+  
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/makeablock.png" width="500"></div>
+  
 At the end of this stage, you should have created these 4 new blocks that you can use in the next steps.  
-To give them a name (aka creating new procedures), you should go to Data & Blocks and click the 
   
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/basicMovements.png" width="768"></div>
