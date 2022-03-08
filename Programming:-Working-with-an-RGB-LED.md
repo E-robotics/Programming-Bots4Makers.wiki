@@ -11,7 +11,10 @@ Don't forget that not every color represented in iyour device by RGB codes can b
   
 The following example code, will make your led blink in color (255, 0, 0), also known as, Red.  
   
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDRGBOnOff.png" width="500"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDRGBOnOff.png" width="500"></div>  
+  
+If, for example, you want do directly control each of the leds inside your RGB Led package, you can write a value to each of the pins your LED is connected. For example, in the following picture, you can see a code that will also blink the led with a Red color.  
+  
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LedOnOff.png" width="500"></div>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDRedGreenBlue.png" width="800"></div>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDProcedure.png" width="500"></div>
