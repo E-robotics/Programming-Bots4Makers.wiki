@@ -20,6 +20,7 @@ In this example, looking at the RIGHT_SQUARE procedure, you can notice that you 
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Sequences_squares.png" width="768"></div>  
   
+  
 If you try to change the "wait 2 seconds" to "wait 3 seconds", what do you think will happen? Will the square be bigger or smaller than before?  
   
 Why don't you try creating other geometrical figures?  
