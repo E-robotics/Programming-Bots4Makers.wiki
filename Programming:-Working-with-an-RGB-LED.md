@@ -6,6 +6,6 @@ The programming page for the _E-Learning course on Mobile Robotics for Adult Edu
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDRGBOnOff.png" width="500"></div>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LedOnOff.png" width="500"></div>
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDRedGreenBlue.png" width="500"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDRedGreenBlue.png" width="800"></div>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDProcedure.png" width="500"></div>
 
