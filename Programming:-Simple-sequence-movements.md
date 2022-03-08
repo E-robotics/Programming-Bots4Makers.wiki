@@ -20,4 +20,9 @@ In this example, looking at the RIGHT_SQUARE procedure, you can notice that you 
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Sequences_squares.png" width="768"></div>  
   
+If you try to change the "wait 2 seconds" to "wait 3 seconds", what do you think will happen? Will the square be bigger or smaller than before?  
+  
+Why don't you try creating other geometrical figures?  
+
+
 [1] BARRADAS, R.; LENCASTRE, JOSÉ ALBERTO; SOARES, S. AND VALENTE, A. (2020). DEVELOPING COMPUTATIONAL THINKING IN EARLY AGES: A REVIEW OF THE CODE.ORG PLATFORM.IN PROCEEDINGS OF THE 12TH INTERNATIONAL CONFERENCE ON COMPUTER SUPPORTED EDUCATION - VOLUME 2: CSEDU, ISBN 978-989-758-417-6, PAGES 157-168. DOI: 10.5220/0009576801570168)
