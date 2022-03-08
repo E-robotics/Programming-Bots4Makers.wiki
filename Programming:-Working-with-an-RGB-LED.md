@@ -4,8 +4,8 @@ The programming page for the _E-Learning course on Mobile Robotics for Adult Edu
 
 ## Programming Bots4Makers Autonomous Car: The RGB LED
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDRGBOnOff.png" width="300"></div>
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LedOnOff.png" width="300"></div>
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDRedGreenBlue.png" width="300"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDRGBOnOff.png" width="500"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LedOnOff.png" width="500"></div>
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDRedGreenBlue.png" width="500"></div>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDProcedure.png" width="500"></div>
 
