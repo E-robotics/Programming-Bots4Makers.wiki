@@ -6,6 +6,10 @@ The programming page for the _E-Learning course on Mobile Robotics for Adult Edu
   
 Your robot is equipped with am RGB Led that allows it to light its led in many colors, by using a pre-created procedure called LED.  
   
+This procedure (explained later) receives 3 parameters representing the amount of Red, Green and Blue light that you want to pass to the Led.  Combined, those 3 values make a color that will be displayed in the Led.  
+Don't forget that not every color represented in iyour device by RGB codes can be displayed on the LED. For example, the (0, 0, 0) code, in your PC represents the Black color, but... when talking about light, the black light is when you have no light... so... the code (0, 0, 0) will represent the LED turned off.  
+  
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDRGBOnOff.png" width="500"></div>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LedOnOff.png" width="500"></div>
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/LEDRedGreenBlue.png" width="800"></div>
