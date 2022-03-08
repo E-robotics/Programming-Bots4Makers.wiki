@@ -8,5 +8,11 @@ The examples on this page are created in a sample project that you can find at h
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/programming.png" width="768"></div>
   
+  If you're familiar to computational concepts, when looking at the program in the following picture, it is possible to identify two concepts identified by Brennan and Resnick (2012): 
+Sequences – A set of steps or instructions that can be executed to complete a coding task, which is why it is important to define the correct order of execution of the commands since changing one of the commands could lead to completely different results;
+Loops - These are mechanisms that allow you to execute the same sequence several times. When solving certain problems, it is possible to identify certain patterns of repetition.
+  (in BARRADAS, R.; LENCASTRE, JOSÉ ALBERTO; SOARES, S. AND VALENTE, A. (2020). DEVELOPING COMPUTATIONAL THINKING IN EARLY AGES: A REVIEW OF THE CODE.ORG PLATFORM.IN PROCEEDINGS OF THE 12TH INTERNATIONAL CONFERENCE ON COMPUTER SUPPORTED EDUCATION - VOLUME 2: CSEDU, ISBN 978-989-758-417-6, PAGES 157-168. DOI: 10.5220/0009576801570168)
   
+
+
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Sequences_squares.png" width="768"></div>
