@@ -25,6 +25,6 @@ If you try to change the "wait 2 seconds" to "wait 3 seconds", what do you think
   
 Why don't you try creating other geometrical figures?  
 
-<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Sequences_square2.png" width="768"></div>  
+<div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Sequences_squares2.png" width="768"></div>  
 
 [1] BARRADAS, R.; LENCASTRE, JOSÉ ALBERTO; SOARES, S. AND VALENTE, A. (2020). DEVELOPING COMPUTATIONAL THINKING IN EARLY AGES: A REVIEW OF THE CODE.ORG PLATFORM.IN PROCEEDINGS OF THE 12TH INTERNATIONAL CONFERENCE ON COMPUTER SUPPORTED EDUCATION - VOLUME 2: CSEDU, ISBN 978-989-758-417-6, PAGES 157-168. DOI: 10.5220/0009576801570168)
