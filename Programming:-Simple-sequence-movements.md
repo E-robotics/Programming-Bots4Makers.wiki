@@ -26,8 +26,8 @@ If you try to change the "wait 2 seconds" to "wait 3 seconds", what do you think
 Why don't you try creating other geometrical figures?  
   
 Try to create the following procedure to do a square with your robot.  
-What differences are from the previous squares?  
-Why do you repeat only 2 times if its a square (4 sides)?  
+  * What differences are from the previous squares?  
+  * Why do you repeat only 2 times if its a square (4 sides)?  
   
 
 <div style="text-align:center"><img src="https://github.com/E-robotics/Programming-Bots4Makers/blob/main/Wiki/Images/Sequences_squares2.png" width="768"></div>  
